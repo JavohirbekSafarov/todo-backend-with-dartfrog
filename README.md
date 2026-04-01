@@ -245,7 +245,3 @@ curl -X DELETE http://localhost:8080/todos/<id>
 - Write unit and integration tests
 - Add OpenAPI or Swagger documentation
 - Prepare Docker support and a deployment pipeline
-
-## License
-
-This project is distributed under the `MIT` License. See the `LICENSE` file for details.

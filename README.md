@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # todo-backend-with-dartfrog
 Todo full backend with dartfrog framework of dart
 =======
@@ -230,18 +229,3 @@ Delete a todo:
 ```sh
 curl -X DELETE http://localhost:8080/todos/<id>
 ```
-
-## Important Notes
-
-- The current persistence layer is in-memory only, so data is not stored permanently
-- Request body validation is minimal
-- Authentication, pagination, filtering, and sorting are not implemented
-- Error handling for invalid JSON or missing fields is basic
-
-## Suggested Improvements
-
-- Add a PostgreSQL or MongoDB implementation for `TodosDataSource`
-- Add DTO or request validation
-- Write unit and integration tests
-- Add OpenAPI or Swagger documentation
-- Prepare Docker support and a deployment pipeline
